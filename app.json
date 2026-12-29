@@ -1,0 +1,73 @@
+{
+  "expo": {
+    "name": "Ритм",
+    "slug": "ritm-habit-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "ritm",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#315B48",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.stanhill.ritmhabittracker"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F6F5F0"
+        }
+      ],
+      [
+        "expo-localization",
+        {
+          "supportedLocales": [
+            "en",
+            "ru",
+            "uk"
+          ]
+        }
+      ],
+      [
+        "expo-navigation-bar",
+        {
+          "enforceContrast": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#315B48",
+          "sounds": [
+            "./assets/notification.mp3",
+            "./assets/notification_ios.wav"
+          ]
+        }
+      ],
+      "expo-font"
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "5e733778-f1aa-4ce4-9c41-39b2ede69e2d"
+      }
+    }
+  }
+}
